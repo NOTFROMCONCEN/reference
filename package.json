@@ -10,7 +10,7 @@
   "scripts": {
     "prepare": "husky",
     "postinstall": "npm run cpy",
-    "build": "refs-cli && npm run cpy",
+    "build": "refs-cli && npm run cpy && node scripts/beian.js",
     "start": "npm run cpy && refs-cli --watch",
     "cpy": "cpy 'appicon/*.png' dist/appicon",
     "prettier": "prettier --write '**/*.{mjs,css,json,prettierrc,lintstagedrc}'",
